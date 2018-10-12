@@ -10,4 +10,4 @@ Class names were updated to make it clear what is their purpose.
 |`react-time-picker__button__input`|`react-time-picker__inputGroup`|A `<div />` element wrapping all inputs.|
 |`react-time-picker__button__input__input`|`react-time-picker__inputGroup__input`|A `<input />` element for picking hour, minute or a second.|
 |`react-time-picker__button__input__divider`|`react-time-picker__inputGroup__divider`|A `<div />` element wrapping a divider between two inputs, usually `.`.|
-|`react-time-picker__button__icon`|`react-time-picker__button`|Calendar button and clear button.|
+|`react-time-picker__button__icon`|`react-time-picker__button`|Clock button and clear button.|
